@@ -1,5 +1,199 @@
 [
  {
+  "fecha": "2026-12-02T08:44:14.234Z",
+  "segundos": 856,
+  "fuentes": [
+   {
+    "fuente": "SECOP II",
+    "estado": "ok",
+    "oportunidades": 2086,
+    "segundos": 3,
+    "informe": {
+     "recibidos": 2170,
+     "directa": 0,
+     "adjudicado": 0,
+     "cerrado": 0,
+     "yaCerro": 10,
+     "enCurso": 70,
+     "sinFecha": 0,
+     "sinCoincidencia": 0,
+     "duplicado": 4,
+     "incompleto": 0,
+     "otrosEstados": {},
+     "otrasFases": {
+      "Pré-Calificación de competidores": 6,
+      "Clarification submission": 35,
+      "Estimate Phase": 8
+     },
+     "mostrados": 2086
+    }
+   },
+   {
+    "fuente": "Banco Mundial",
+    "estado": "ok",
+    "oportunidades": 20,
+    "segundos": 12,
+    "informe": {
+     "recibidos": 2077,
+     "adjudicado": 1752,
+     "yaCerro": 304,
+     "sinFecha": 1,
+     "duplicado": 0,
+     "paisesConError": [],
+     "mostrados": 20
+    }
+   },
+   {
+    "fuente": "UNGM (ONU)",
+    "estado": "ok",
+    "oportunidades": 192,
+    "segundos": 202,
+    "informe": {
+     "paginas": 84,
+     "recibidos": 1243,
+     "otrasRegiones": 993,
+     "variasLocalizaciones": 52,
+     "sinFecha": 0,
+     "yaCerro": 0,
+     "duplicado": 6,
+     "tipos": {
+      "Invitation to bid": 53,
+      "Request for quotation": 74,
+      "Call for individual consultants": 10,
+      "Request for proposal": 42,
+      "Request for EOI": 7,
+      "Not set": 4,
+      "Request for information": 1,
+      "Grant support-call for proposal": 1
+     },
+     "paisesVistos": {
+      "Ukraine": 43,
+      "Philippines": 36,
+      "Pakistan": 29,
+      "Syrian Arab Republic": 27,
+      "Ethiopia": 25,
+      "Jordan": 25,
+      "Sudan": 23,
+      "India": 20,
+      "Nigeria": 20,
+      "Lebanon": 20,
+      "Moldova, Republic of": 18,
+      "Afghanistan": 18,
+      "Switzerland": 17,
+      "Thailand": 17,
+      "Bangladesh": 17,
+      "Palestine, State of": 17,
+      "Central African Republic": 17,
+      "Kenya": 16,
+      "Somalia": 16,
+      "Sierra Leone": 15,
+      "Mozambique": 15,
+      "South Sudan": 15,
+      "Uganda": 15,
+      "Sri Lanka": 14,
+      "Viet Nam": 14
+     },
+     "mostrados": 192
+    }
+   },
+   {
+    "fuente": "Empleos.hn",
+    "estado": "error",
+    "mensaje": "La categoría Consultorías llegó vacía (¿cambió la página?)",
+    "oportunidades": 16,
+    "conservadasDeAyer": true,
+    "segundos": 5
+   },
+   {
+    "fuente": "HonduCompras (ONCAE)",
+    "estado": "ok",
+    "oportunidades": 209,
+    "segundos": 856,
+    "informe": {
+     "paginas": 45,
+     "recibidos": 1350,
+     "consultorias": 4,
+     "sinFecha": 0,
+     "yaCerro": 1141,
+     "duplicado": 0,
+     "modalidades": {
+      "Licitación pública nacional": 38,
+      "Concurso público nacional": 3,
+      "Concurso privado": 2,
+      "Licitación privada": 10,
+      "Compra Menor": 148,
+      "Contratación directa": 5,
+      "Concurso público internacional": 1,
+      "Licitación pública internacional": 2
+     },
+     "paginasSaltadas": [
+      46
+     ],
+     "recorrido": [
+      "1:30",
+      "2:30",
+      "3:30",
+      "4:30",
+      "5:30",
+      "6:30",
+      "7:30",
+      "8:30",
+      "9:30",
+      "10:30",
+      "11:30",
+      "12:30",
+      "13:30",
+      "14:30",
+      "15:30",
+      "16:30",
+      "17:30",
+      "18:30",
+      "19:30",
+      "20:30",
+      "21:30",
+      "22:30",
+      "23:30",
+      "24:30",
+      "25:30",
+      "26:30",
+      "27:30",
+      "28:30",
+      "29:30",
+      "30:30"
+     ],
+     "reaperturas": 1,
+     "incompleta": "falló la página 46 y no se pudo seguir",
+     "mostrados": 209
+    }
+   },
+   {
+    "fuente": "BCIE",
+    "estado": "ok",
+    "oportunidades": 15,
+    "segundos": 0,
+    "informe": {
+     "proyectos": 246,
+     "institucionales": 0,
+     "institucionalesNoConsultoria": 0,
+     "sinFecha": 0,
+     "yaCerro": 231,
+     "duplicado": 0,
+     "paises": {
+      "El Salvador": 4,
+      "Guatemala": 3,
+      "Argentina": 2,
+      "Belice": 1,
+      "Costa Rica": 2,
+      "Honduras": 1,
+      "Nicaragua": 2
+     },
+     "avisosEnPagina": 246,
+     "mostrados": 15
+    }
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-01T00:21:20.057Z",
   "segundos": 1538,
   "fuentes": [
