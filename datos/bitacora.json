@@ -1,5 +1,207 @@
 [
  {
+  "fecha": "2026-12-10T01:35:55.949Z",
+  "segundos": 1122,
+  "fuentes": [
+   {
+    "fuente": "SECOP II",
+    "estado": "ok",
+    "oportunidades": 1599,
+    "segundos": 6,
+    "informe": {
+     "recibidos": 1693,
+     "directa": 0,
+     "adjudicado": 28,
+     "cerrado": 0,
+     "yaCerro": 16,
+     "enCurso": 40,
+     "sinFecha": 0,
+     "sinCoincidencia": 0,
+     "duplicado": 10,
+     "incompleto": 0,
+     "otrosEstados": {},
+     "otrasFases": {
+      "Clarification submission": 25,
+      "Estimate Phase": 2
+     },
+     "mostrados": 1599
+    }
+   },
+   {
+    "fuente": "Banco Mundial",
+    "estado": "ok",
+    "oportunidades": 23,
+    "segundos": 11,
+    "informe": {
+     "recibidos": 2077,
+     "adjudicado": 1755,
+     "yaCerro": 298,
+     "sinFecha": 1,
+     "duplicado": 0,
+     "paisesConError": [],
+     "mostrados": 23
+    }
+   },
+   {
+    "fuente": "UNGM (ONU)",
+    "estado": "ok",
+    "oportunidades": 186,
+    "segundos": 204,
+    "informe": {
+     "paginas": 84,
+     "recibidos": 1244,
+     "otrasRegiones": 990,
+     "variasLocalizaciones": 60,
+     "sinFecha": 0,
+     "yaCerro": 5,
+     "duplicado": 3,
+     "tipos": {
+      "Request for quotation": 72,
+      "Invitation to bid": 46,
+      "Call for individual consultants": 12,
+      "Request for proposal": 43,
+      "Request for information": 2,
+      "Request for EOI": 6,
+      "Not set": 4,
+      "Grant support-call for proposal": 1
+     },
+     "paisesVistos": {
+      "Ukraine": 41,
+      "Afghanistan": 35,
+      "Philippines": 34,
+      "Pakistan": 27,
+      "Ethiopia": 25,
+      "Syrian Arab Republic": 24,
+      "Switzerland": 23,
+      "Lebanon": 23,
+      "Somalia": 22,
+      "Jordan": 21,
+      "Tunisia": 20,
+      "Moldova, Republic of": 20,
+      "Mozambique": 20,
+      "Nepal": 19,
+      "Bangladesh": 19,
+      "Egypt": 17,
+      "Uganda": 17,
+      "Senegal": 17,
+      "Viet Nam": 17,
+      "Nigeria": 15,
+      "Sudan": 14,
+      "Maldives": 14,
+      "South Sudan": 14,
+      "Chad": 12,
+      "Sri Lanka": 12
+     },
+     "mostrados": 186
+    }
+   },
+   {
+    "fuente": "Empleos.hn",
+    "estado": "ok",
+    "oportunidades": 17,
+    "segundos": 32,
+    "informe": {
+     "paginas": 7,
+     "categoria": 18,
+     "porPalabra": 50,
+     "descartadasPorPalabra": 21,
+     "sinFecha": 0,
+     "yaCerro": 5,
+     "ruido": 7,
+     "duplicado": 18,
+     "fichasSinLeer": 0,
+     "tipos": {
+      "Consultoría": 13,
+      "Licitación": 4
+     },
+     "mostrados": 17
+    }
+   },
+   {
+    "fuente": "HonduCompras (ONCAE)",
+    "estado": "ok",
+    "oportunidades": 122,
+    "segundos": 1122,
+    "informe": {
+     "paginas": 60,
+     "recibidos": 1800,
+     "consultorias": 7,
+     "sinFecha": 0,
+     "yaCerro": 1678,
+     "duplicado": 0,
+     "modalidades": {
+      "Licitación pública nacional": 47,
+      "Licitación pública internacional": 3,
+      "Concurso público nacional": 6,
+      "Concurso privado": 1,
+      "Licitación privada": 6,
+      "Compra Menor": 51,
+      "Contratación directa": 7,
+      "Concurso público internacional": 1
+     },
+     "paginasSaltadas": [],
+     "recorrido": [
+      "1:30",
+      "2:30",
+      "3:30",
+      "4:30",
+      "5:30",
+      "6:30",
+      "7:30",
+      "8:30",
+      "9:30",
+      "10:30",
+      "11:30",
+      "12:30",
+      "13:30",
+      "14:30",
+      "15:30",
+      "16:30",
+      "17:30",
+      "18:30",
+      "19:30",
+      "20:30",
+      "21:30",
+      "22:30",
+      "23:30",
+      "24:30",
+      "25:30",
+      "26:30",
+      "27:30",
+      "28:30",
+      "29:30",
+      "30:30"
+     ],
+     "mostrados": 122
+    }
+   },
+   {
+    "fuente": "BCIE",
+    "estado": "ok",
+    "oportunidades": 23,
+    "segundos": 1,
+    "informe": {
+     "proyectos": 256,
+     "institucionales": 0,
+     "institucionalesNoConsultoria": 0,
+     "sinFecha": 0,
+     "yaCerro": 233,
+     "duplicado": 0,
+     "paises": {
+      "El Salvador": 8,
+      "Honduras": 3,
+      "Guatemala": 5,
+      "Belice": 2,
+      "Argentina": 3,
+      "Costa Rica": 2
+     },
+     "avisosEnPagina": 256,
+     "mostrados": 23
+    }
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-08T22:38:53.268Z",
   "segundos": 1537,
   "fuentes": [
@@ -7909,52 +8111,6 @@
     "estado": "ok",
     "oportunidades": 30,
     "segundos": 12,
-    "informe": {
-     "recibidos": 2077,
-     "adjudicado": 1765,
-     "yaCerro": 281,
-     "sinFecha": 1,
-     "duplicado": 0,
-     "paisesConError": [],
-     "mostrados": 30
-    }
-   }
-  ]
- },
- {
-  "fecha": "2026-10-25T20:30:21.211Z",
-  "segundos": 19,
-  "fuentes": [
-   {
-    "fuente": "SECOP II",
-    "estado": "ok",
-    "oportunidades": 2711,
-    "segundos": 3,
-    "informe": {
-     "recibidos": 3175,
-     "directa": 0,
-     "adjudicado": 79,
-     "cerrado": 0,
-     "yaCerro": 8,
-     "enCurso": 48,
-     "sinFecha": 0,
-     "sinCoincidencia": 0,
-     "duplicado": 329,
-     "incompleto": 0,
-     "otrosEstados": {},
-     "otrasFases": {
-      "Estimate Phase": 15,
-      "Clarification submission": 13,
-      "Pré-Calificación de competidores": 1
-     },
-     "mostrados": 2711
-    }
-   },
-   {
-    "fuente": "Banco Mundial",
-    "estado": "ok",
-    "oportunidades": 30,
-    "segundos": 16,
     "informe": {
      "recibidos": 2077,
      "adjudicado": 1765,
