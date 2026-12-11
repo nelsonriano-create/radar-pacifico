@@ -1,5 +1,157 @@
 [
  {
+  "fecha": "2026-12-11T04:12:51.118Z",
+  "segundos": 203,
+  "fuentes": [
+   {
+    "fuente": "SECOP II",
+    "estado": "ok",
+    "oportunidades": 1253,
+    "segundos": 3,
+    "informe": {
+     "recibidos": 1346,
+     "directa": 0,
+     "adjudicado": 28,
+     "cerrado": 0,
+     "yaCerro": 25,
+     "enCurso": 30,
+     "sinFecha": 0,
+     "sinCoincidencia": 0,
+     "duplicado": 10,
+     "incompleto": 0,
+     "otrosEstados": {},
+     "otrasFases": {
+      "Clarification submission": 24,
+      "Estimate Phase": 2
+     },
+     "mostrados": 1253
+    }
+   },
+   {
+    "fuente": "Banco Mundial",
+    "estado": "ok",
+    "oportunidades": 22,
+    "segundos": 13,
+    "informe": {
+     "recibidos": 2077,
+     "adjudicado": 1756,
+     "yaCerro": 298,
+     "sinFecha": 1,
+     "duplicado": 0,
+     "paisesConError": [],
+     "mostrados": 22
+    }
+   },
+   {
+    "fuente": "UNGM (ONU)",
+    "estado": "ok",
+    "oportunidades": 183,
+    "segundos": 202,
+    "informe": {
+     "paginas": 84,
+     "recibidos": 1245,
+     "otrasRegiones": 994,
+     "variasLocalizaciones": 58,
+     "sinFecha": 0,
+     "yaCerro": 3,
+     "duplicado": 7,
+     "tipos": {
+      "Call for individual consultants": 14,
+      "Request for quotation": 66,
+      "Request for EOI": 7,
+      "Invitation to bid": 46,
+      "Request for proposal": 44,
+      "Request for information": 2,
+      "Not set": 3,
+      "Grant support-call for proposal": 1
+     },
+     "paisesVistos": {
+      "Ukraine": 41,
+      "Afghanistan": 40,
+      "Philippines": 32,
+      "Pakistan": 30,
+      "Ethiopia": 27,
+      "Syrian Arab Republic": 26,
+      "Somalia": 24,
+      "Mozambique": 24,
+      "Switzerland": 22,
+      "Tunisia": 21,
+      "Jordan": 20,
+      "Bangladesh": 20,
+      "Lebanon": 20,
+      "Moldova, Republic of": 18,
+      "Senegal": 17,
+      "Nepal": 17,
+      "Nigeria": 16,
+      "South Sudan": 15,
+      "Uganda": 15,
+      "Egypt": 15,
+      "Yemen": 14,
+      "Botswana": 14,
+      "Sri Lanka": 13,
+      "Uzbekistan": 13,
+      "Iraq": 13
+     },
+     "mostrados": 183
+    }
+   },
+   {
+    "fuente": "Empleos.hn",
+    "estado": "ok",
+    "oportunidades": 13,
+    "segundos": 26,
+    "informe": {
+     "paginas": 5,
+     "categoria": 16,
+     "porPalabra": 43,
+     "descartadasPorPalabra": 21,
+     "sinFecha": 0,
+     "yaCerro": 4,
+     "ruido": 7,
+     "duplicado": 14,
+     "fichasSinLeer": 0,
+     "tipos": {
+      "Consultoría": 10,
+      "Licitación": 3
+     },
+     "mostrados": 13
+    }
+   },
+   {
+    "fuente": "HonduCompras (ONCAE)",
+    "estado": "error",
+    "mensaje": "HonduCompras no respondió tras 3 intento(s) (UND_ERR_CONNECT_TIMEOUT)",
+    "oportunidades": 86,
+    "conservadasDeAyer": true,
+    "segundos": 55
+   },
+   {
+    "fuente": "BCIE",
+    "estado": "ok",
+    "oportunidades": 23,
+    "segundos": 1,
+    "informe": {
+     "proyectos": 257,
+     "institucionales": 0,
+     "institucionalesNoConsultoria": 0,
+     "sinFecha": 0,
+     "yaCerro": 234,
+     "duplicado": 0,
+     "paises": {
+      "Honduras": 4,
+      "El Salvador": 8,
+      "Guatemala": 4,
+      "Belice": 2,
+      "Argentina": 3,
+      "Costa Rica": 2
+     },
+     "avisosEnPagina": 257,
+     "mostrados": 23
+    }
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-10T01:35:55.949Z",
   "segundos": 1122,
   "fuentes": [
@@ -8073,52 +8225,6 @@
      "duplicado": 0,
      "tipos": {},
      "mostrados": 0
-    }
-   }
-  ]
- },
- {
-  "fecha": "2026-10-25T20:41:23.296Z",
-  "segundos": 14,
-  "fuentes": [
-   {
-    "fuente": "SECOP II",
-    "estado": "ok",
-    "oportunidades": 2711,
-    "segundos": 2,
-    "informe": {
-     "recibidos": 3175,
-     "directa": 0,
-     "adjudicado": 79,
-     "cerrado": 0,
-     "yaCerro": 8,
-     "enCurso": 48,
-     "sinFecha": 0,
-     "sinCoincidencia": 0,
-     "duplicado": 329,
-     "incompleto": 0,
-     "otrosEstados": {},
-     "otrasFases": {
-      "Estimate Phase": 15,
-      "Clarification submission": 13,
-      "Pré-Calificación de competidores": 1
-     },
-     "mostrados": 2711
-    }
-   },
-   {
-    "fuente": "Banco Mundial",
-    "estado": "ok",
-    "oportunidades": 30,
-    "segundos": 12,
-    "informe": {
-     "recibidos": 2077,
-     "adjudicado": 1765,
-     "yaCerro": 281,
-     "sinFecha": 1,
-     "duplicado": 0,
-     "paisesConError": [],
-     "mostrados": 30
     }
    }
   ]
