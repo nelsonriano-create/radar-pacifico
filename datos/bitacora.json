@@ -1,5 +1,157 @@
 [
  {
+  "fecha": "2026-12-12T04:00:53.256Z",
+  "segundos": 206,
+  "fuentes": [
+   {
+    "fuente": "SECOP II",
+    "estado": "ok",
+    "oportunidades": 1018,
+    "segundos": 2,
+    "informe": {
+     "recibidos": 1146,
+     "directa": 0,
+     "adjudicado": 44,
+     "cerrado": 0,
+     "yaCerro": 53,
+     "enCurso": 21,
+     "sinFecha": 0,
+     "sinCoincidencia": 0,
+     "duplicado": 10,
+     "incompleto": 0,
+     "otrosEstados": {},
+     "otrasFases": {
+      "Clarification submission": 21,
+      "Estimate Phase": 1
+     },
+     "mostrados": 1018
+    }
+   },
+   {
+    "fuente": "Banco Mundial",
+    "estado": "ok",
+    "oportunidades": 24,
+    "segundos": 13,
+    "informe": {
+     "recibidos": 2077,
+     "adjudicado": 1756,
+     "yaCerro": 296,
+     "sinFecha": 1,
+     "duplicado": 0,
+     "paisesConError": [],
+     "mostrados": 24
+    }
+   },
+   {
+    "fuente": "UNGM (ONU)",
+    "estado": "ok",
+    "oportunidades": 172,
+    "segundos": 206,
+    "informe": {
+     "paginas": 83,
+     "recibidos": 1221,
+     "otrasRegiones": 977,
+     "variasLocalizaciones": 60,
+     "sinFecha": 0,
+     "yaCerro": 3,
+     "duplicado": 9,
+     "tipos": {
+      "Request for proposal": 40,
+      "Request for quotation": 59,
+      "Invitation to bid": 48,
+      "Grant support-call for proposal": 1,
+      "Call for individual consultants": 13,
+      "Not set": 5,
+      "Request for EOI": 5,
+      "Request for information": 1
+     },
+     "paisesVistos": {
+      "Ukraine": 41,
+      "Afghanistan": 40,
+      "Philippines": 32,
+      "Pakistan": 31,
+      "Somalia": 26,
+      "Syrian Arab Republic": 26,
+      "Ethiopia": 25,
+      "Mozambique": 23,
+      "Tunisia": 21,
+      "Moldova, Republic of": 21,
+      "Jordan": 20,
+      "Bangladesh": 20,
+      "Lebanon": 19,
+      "Uganda": 18,
+      "Switzerland": 17,
+      "Nigeria": 17,
+      "South Sudan": 16,
+      "Egypt": 16,
+      "Viet Nam": 15,
+      "Yemen": 14,
+      "Nepal": 13,
+      "Iraq": 13,
+      "Sudan": 13,
+      "Maldives": 13,
+      "Botswana": 13
+     },
+     "mostrados": 172
+    }
+   },
+   {
+    "fuente": "Empleos.hn",
+    "estado": "ok",
+    "oportunidades": 14,
+    "segundos": 24,
+    "informe": {
+     "paginas": 5,
+     "categoria": 16,
+     "porPalabra": 51,
+     "descartadasPorPalabra": 30,
+     "sinFecha": 0,
+     "yaCerro": 1,
+     "ruido": 7,
+     "duplicado": 15,
+     "fichasSinLeer": 0,
+     "tipos": {
+      "Consultoría": 11,
+      "Licitación": 3
+     },
+     "mostrados": 14
+    }
+   },
+   {
+    "fuente": "HonduCompras (ONCAE)",
+    "estado": "error",
+    "mensaje": "HonduCompras no respondió tras 3 intento(s) (UND_ERR_CONNECT_TIMEOUT)",
+    "oportunidades": 56,
+    "conservadasDeAyer": true,
+    "segundos": 55
+   },
+   {
+    "fuente": "BCIE",
+    "estado": "ok",
+    "oportunidades": 24,
+    "segundos": 1,
+    "informe": {
+     "proyectos": 259,
+     "institucionales": 0,
+     "institucionalesNoConsultoria": 0,
+     "sinFecha": 0,
+     "yaCerro": 235,
+     "duplicado": 0,
+     "paises": {
+      "Belice": 3,
+      "Honduras": 4,
+      "El Salvador": 8,
+      "Guatemala": 4,
+      "Argentina": 3,
+      "Costa Rica": 2
+     },
+     "avisosEnPagina": 259,
+     "mostrados": 24
+    }
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-11T04:12:51.118Z",
   "segundos": 203,
   "fuentes": [
@@ -8161,69 +8313,6 @@
       "Uganda var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 21,
       "Austria var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 20
      },
-     "mostrados": 0
-    }
-   }
-  ]
- },
- {
-  "fecha": "2026-10-25T21:01:43.658Z",
-  "segundos": 247,
-  "fuentes": [
-   {
-    "fuente": "SECOP II",
-    "estado": "ok",
-    "oportunidades": 2711,
-    "segundos": 3,
-    "informe": {
-     "recibidos": 3175,
-     "directa": 0,
-     "adjudicado": 79,
-     "cerrado": 0,
-     "yaCerro": 8,
-     "enCurso": 48,
-     "sinFecha": 0,
-     "sinCoincidencia": 0,
-     "duplicado": 329,
-     "incompleto": 0,
-     "otrosEstados": {},
-     "otrasFases": {
-      "Estimate Phase": 15,
-      "Clarification submission": 13,
-      "Pré-Calificación de competidores": 1
-     },
-     "mostrados": 2711
-    }
-   },
-   {
-    "fuente": "Banco Mundial",
-    "estado": "ok",
-    "oportunidades": 30,
-    "segundos": 11,
-    "informe": {
-     "recibidos": 2077,
-     "adjudicado": 1765,
-     "yaCerro": 281,
-     "sinFecha": 1,
-     "duplicado": 0,
-     "paisesConError": [],
-     "mostrados": 30
-    }
-   },
-   {
-    "fuente": "UNGM (ONU)",
-    "estado": "ok",
-    "oportunidades": 0,
-    "segundos": 233,
-    "informe": {
-     "paginas": 110,
-     "recibidos": 1625,
-     "otrasRegiones": 1625,
-     "variasLocalizaciones": 0,
-     "sinFecha": 0,
-     "yaCerro": 0,
-     "duplicado": 0,
-     "tipos": {},
      "mostrados": 0
     }
    }
