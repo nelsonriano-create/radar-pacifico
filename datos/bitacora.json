@@ -1,5 +1,157 @@
 [
  {
+  "fecha": "2026-12-13T02:36:57.837Z",
+  "segundos": 174,
+  "fuentes": [
+   {
+    "fuente": "SECOP II",
+    "estado": "ok",
+    "oportunidades": 1006,
+    "segundos": 6,
+    "informe": {
+     "recibidos": 1136,
+     "directa": 0,
+     "adjudicado": 44,
+     "cerrado": 0,
+     "yaCerro": 53,
+     "enCurso": 23,
+     "sinFecha": 0,
+     "sinCoincidencia": 0,
+     "duplicado": 10,
+     "incompleto": 0,
+     "otrosEstados": {},
+     "otrasFases": {
+      "Clarification submission": 22,
+      "Estimate Phase": 1
+     },
+     "mostrados": 1006
+    }
+   },
+   {
+    "fuente": "Banco Mundial",
+    "estado": "ok",
+    "oportunidades": 25,
+    "segundos": 12,
+    "informe": {
+     "recibidos": 2077,
+     "adjudicado": 1757,
+     "yaCerro": 294,
+     "sinFecha": 1,
+     "duplicado": 0,
+     "paisesConError": [],
+     "mostrados": 25
+    }
+   },
+   {
+    "fuente": "UNGM (ONU)",
+    "estado": "ok",
+    "oportunidades": 172,
+    "segundos": 174,
+    "informe": {
+     "paginas": 82,
+     "recibidos": 1212,
+     "otrasRegiones": 974,
+     "variasLocalizaciones": 58,
+     "sinFecha": 0,
+     "yaCerro": 0,
+     "duplicado": 8,
+     "tipos": {
+      "Request for proposal": 40,
+      "Request for quotation": 58,
+      "Invitation to bid": 49,
+      "Grant support-call for proposal": 1,
+      "Call for individual consultants": 13,
+      "Not set": 5,
+      "Request for EOI": 5,
+      "Request for information": 1
+     },
+     "paisesVistos": {
+      "Ukraine": 42,
+      "Afghanistan": 39,
+      "Pakistan": 31,
+      "Philippines": 31,
+      "Ethiopia": 26,
+      "Syrian Arab Republic": 26,
+      "Somalia": 25,
+      "Mozambique": 24,
+      "Tunisia": 22,
+      "Moldova, Republic of": 20,
+      "Jordan": 20,
+      "Bangladesh": 20,
+      "Lebanon": 19,
+      "Uganda": 18,
+      "Switzerland": 17,
+      "Nigeria": 17,
+      "South Sudan": 15,
+      "Egypt": 15,
+      "Viet Nam": 15,
+      "Senegal": 14,
+      "Nepal": 14,
+      "Yemen": 14,
+      "Uzbekistan": 13,
+      "Iraq": 13,
+      "Maldives": 13
+     },
+     "mostrados": 172
+    }
+   },
+   {
+    "fuente": "Empleos.hn",
+    "estado": "ok",
+    "oportunidades": 16,
+    "segundos": 26,
+    "informe": {
+     "paginas": 6,
+     "categoria": 16,
+     "porPalabra": 56,
+     "descartadasPorPalabra": 33,
+     "sinFecha": 0,
+     "yaCerro": 0,
+     "ruido": 7,
+     "duplicado": 16,
+     "fichasSinLeer": 0,
+     "tipos": {
+      "Consultoría": 12,
+      "Licitación": 4
+     },
+     "mostrados": 16
+    }
+   },
+   {
+    "fuente": "HonduCompras (ONCAE)",
+    "estado": "error",
+    "mensaje": "HonduCompras no respondió tras 3 intento(s) (UND_ERR_CONNECT_TIMEOUT)",
+    "oportunidades": 56,
+    "conservadasDeAyer": true,
+    "segundos": 55
+   },
+   {
+    "fuente": "BCIE",
+    "estado": "ok",
+    "oportunidades": 24,
+    "segundos": 1,
+    "informe": {
+     "proyectos": 259,
+     "institucionales": 0,
+     "institucionalesNoConsultoria": 0,
+     "sinFecha": 0,
+     "yaCerro": 235,
+     "duplicado": 0,
+     "paises": {
+      "Belice": 3,
+      "Honduras": 4,
+      "El Salvador": 8,
+      "Guatemala": 4,
+      "Argentina": 3,
+      "Costa Rica": 2
+     },
+     "avisosEnPagina": 259,
+     "mostrados": 24
+    }
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-12T04:00:53.256Z",
   "segundos": 206,
   "fuentes": [
@@ -8214,106 +8366,6 @@
       "Mozambique": 16
      },
      "mostrados": 262
-    }
-   }
-  ]
- },
- {
-  "fecha": "2026-10-25T21:07:06.557Z",
-  "segundos": 243,
-  "fuentes": [
-   {
-    "fuente": "SECOP II",
-    "estado": "ok",
-    "oportunidades": 2711,
-    "segundos": 3,
-    "informe": {
-     "recibidos": 3175,
-     "directa": 0,
-     "adjudicado": 79,
-     "cerrado": 0,
-     "yaCerro": 8,
-     "enCurso": 48,
-     "sinFecha": 0,
-     "sinCoincidencia": 0,
-     "duplicado": 329,
-     "incompleto": 0,
-     "otrosEstados": {},
-     "otrasFases": {
-      "Estimate Phase": 15,
-      "Clarification submission": 13,
-      "Pré-Calificación de competidores": 1
-     },
-     "mostrados": 2711
-    }
-   },
-   {
-    "fuente": "Banco Mundial",
-    "estado": "ok",
-    "oportunidades": 30,
-    "segundos": 12,
-    "informe": {
-     "recibidos": 2077,
-     "adjudicado": 1765,
-     "yaCerro": 281,
-     "sinFecha": 1,
-     "duplicado": 0,
-     "paisesConError": [],
-     "mostrados": 30
-    }
-   },
-   {
-    "fuente": "UNGM (ONU)",
-    "estado": "ok",
-    "oportunidades": 0,
-    "segundos": 228,
-    "informe": {
-     "paginas": 110,
-     "recibidos": 1625,
-     "otrasRegiones": 1625,
-     "variasLocalizaciones": 0,
-     "sinFecha": 0,
-     "yaCerro": 0,
-     "duplicado": 0,
-     "tipos": {},
-     "muestra": {
-      "id": "319639",
-      "titulo": "Capacity Building of the Domestic Workers Committee",
-      "limite": "03-Nov-2026 09:59 (GMT 2.00)",
-      "publicado": "25-Oct-2026",
-      "agencia": "ILO",
-      "tipo": "Call for individual consultants",
-      "referencia": "rfx_12941_ROAS",
-      "pais": "Jordan var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });"
-     },
-     "paisesVistos": {
-      "Multiple destinations var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 74,
-      "Philippines var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 42,
-      "Afghanistan var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 41,
-      "Jordan var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 38,
-      "Kenya var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 38,
-      "Pakistan var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 32,
-      "Colombia var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 32,
-      "Syrian Arab Republic var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 31,
-      "Lebanon var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 29,
-      "Ukraine var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 28,
-      "Bangladesh var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 26,
-      "Guatemala var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 26,
-      "Sierra Leone var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 25,
-      "Nigeria var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 25,
-      "Sudan var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 24,
-      "Ethiopia var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 24,
-      "Sri Lanka var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 24,
-      "Peru var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 22,
-      "Congo, The Democratic Republic of the var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 22,
-      "Moldova, Republic of var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 22,
-      "Egypt var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 21,
-      "India var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 21,
-      "Switzerland var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 21,
-      "Uganda var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 21,
-      "Austria var deadlineCells = document.querySelectorAll('.tableCell.resultInfo1.deadline span'); deadlineCells.forEach(function (deadlineCell) { var existingSpan = deadlineCell.parentElement.querySelector('.remainingDays'); if (!existingSpan) { var remainingDaysInput = deadlineCell.parentElement.querySelector('.remainingDaysToDeadline'); var remainingDays = remainingDaysInput ? Number.parseFloat(remainingDaysInput.textContent) : null; if (remainingDays != null && remainingDays = 0) { remainingDaysSpan.textContent = 'Expires within 24 hours'; } else if (remainingDays 1) { var expireIn7daysMessage1 = 'Expires within '; var expireIn7daysMessage2 = ' days'; remainingDaysSpan.textContent = expireIn7daysMessage1 + parseInt(remainingDays) + expireIn7daysMessage2; } else { var expiredNoticeMessage = 'Expired '; remainingDaysSpan.textContent = expiredNoticeMessage; } deadlineCell.parentElement.appendChild(remainingDaysSpan); } } });": 20
-     },
-     "mostrados": 0
     }
    }
   ]
