@@ -227,7 +227,31 @@ async function descargarSecop({ token = "", hoy = new Date(), maxPaginas = 15 } 
       if (lote.length < 1000) break;
     }
   }
-  return filtrarSecop(filas, null, hoy);
+  const resultado = filtrarSecop(filas, null, hoy);
+
+  // FRESCURA: ¿cuál es el proceso más reciente que tiene datos.gov.co?
+  // Si ese día quedó atrás, la copia de SECOP está desactualizada
+  // (pasó en dic-2026: dejó de recibir procesos nuevos desde el 4-dic).
+  try {
+    const p = new URLSearchParams({ "$select": "max(fecha_de_publicacion_del) as ultima" });
+    const r = await fetch(SECOP.url + "?" + p, { headers: cabeceras });
+    if (r.ok) {
+      const [fila] = await r.json();
+      if (fila && fila.ultima) resultado.informe.ultimaPublicacion = String(fila.ultima).slice(0, 10);
+    }
+    // Y cuántos procesos se publicaron en los últimos 3 días. Lo normal es
+    // más de 1.000 (entre semana llegan 5.000-7.000 al día). Si llegan muy
+    // pocos, la copia se está atrasando aunque siga entrando algo.
+    const hace3 = new Date(hoy.getTime() - 3 * 86400000).toISOString().slice(0, 10);
+    const q = new URLSearchParams({ "$select": "count(*) as n", "$where": `fecha_de_publicacion_del >= '${hace3}'` });
+    const r2 = await fetch(SECOP.url + "?" + q, { headers: cabeceras });
+    if (r2.ok) {
+      const [fila] = await r2.json();
+      if (fila && fila.n != null) resultado.informe.publicadosUltimos3Dias = Number(fila.n);
+    }
+  } catch (e) { /* si falla esta consulta, simplemente no se revisa la frescura */ }
+
+  return resultado;
 }
 
 // --- Todo junto: buscar en SECOP II --------------------------

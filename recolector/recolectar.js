@@ -65,6 +65,29 @@ const UMBRAL_CAIDA = 0.5;
 // (para que una fuente pequeña, que varía mucho, no se bloquee).
 const MINIMO_PARA_COMPARAR = 50;
 
+// FRESCURA: una fuente puede responder "bien" pero con datos viejos
+// (dic-2026: datos.gov.co dejó de recibir procesos de SECOP II).
+// Si su proceso más reciente tiene más de estos días, o si en los
+// últimos 3 días llegaron menos de MINIMO_3_DIAS, se marca
+// "desactualizada" y el buscador muestra un aviso.
+const DIAS_SIN_NOVEDAD = 2;
+const MINIMO_3_DIAS = 1000;
+const MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+function revisarFrescura(informe) {
+  if (!informe) return null;
+  const ultima = informe.ultimaPublicacion;
+  const pocos = informe.publicadosUltimos3Dias;
+  let dias = null;
+  if (ultima) dias = Math.floor((Date.now() - new Date(ultima + "T12:00:00Z").getTime()) / 86400000);
+  const vieja = dias !== null && dias > DIAS_SIN_NOVEDAD;
+  const escasa = typeof pocos === "number" && pocos < MINIMO_3_DIAS;
+  if (!vieja && !escasa) return null;
+  const fecha = ultima ? `${+ultima.slice(8, 10)} ${MESES_CORTOS[+ultima.slice(5, 7) - 1]}` : "";
+  return vieja
+    ? `La fuente oficial no publica procesos nuevos desde el ${fecha}; pueden faltar oportunidades recientes`
+    : `La fuente oficial recibió muy pocos procesos en los últimos 3 días (${pocos}); pueden faltar oportunidades recientes`;
+}
+
 // Devuelve las oportunidades de ayer de una fuente que siguen abiertas
 // (quita las que ya cerraron; las "Próximamente" sin fecha se quedan).
 function conservarDeAyer(anterior, nombre) {
@@ -104,9 +127,11 @@ function conservarDeAyer(anterior, nombre) {
         console.log(`⚠ ${fuente.nombre}: trajo ${fichas.length} (ayer ${deAyer.length}); se conservan las de ayer`);
       } else {
         todas.push(...fichas.map(liviana));
-        resumen.push({ fuente: fuente.nombre, estado: "ok", oportunidades: fichas.length,
+        const atraso = revisarFrescura(informe);
+        resumen.push({ fuente: fuente.nombre, estado: atraso ? "desactualizada" : "ok",
+          ...(atraso ? { mensaje: atraso } : {}), oportunidades: fichas.length,
           segundos: res.segundos, informe });
-        console.log(`✔ ${fuente.nombre}: ${fichas.length} oportunidades abiertas`);
+        console.log(`${atraso ? "⚠" : "✔"} ${fuente.nombre}: ${fichas.length} oportunidades abiertas${atraso ? " — " + atraso : ""}`);
       }
     } catch (e) {
       // Falló: se conservan las de ayer de esta fuente (solo las que siguen abiertas)
@@ -122,7 +147,8 @@ function conservarDeAyer(anterior, nombre) {
   fs.writeFileSync(ARCHIVO, JSON.stringify({
     generado: new Date().toISOString(),
     total: todas.length,
-    fuentes: resumen.map(r => ({ fuente: r.fuente, estado: r.estado, oportunidades: r.oportunidades })),
+    fuentes: resumen.map(r => ({ fuente: r.fuente, estado: r.estado, oportunidades: r.oportunidades,
+      ...(r.mensaje ? { mensaje: r.mensaje } : {}) })),
     oportunidades: todas
   }));
 

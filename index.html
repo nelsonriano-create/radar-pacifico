@@ -23,6 +23,7 @@
   --boton-bg:#1D4E89; --boton-texto:#FFFFFF;
   --chip-on-bg:#15202E; --chip-on-fg:#FFFFFF; --chip-fg:#3A4656; --chip-bg:#FFFFFF;
   --estrella:#D99A0B; --sombra:0 12px 30px rgba(15,31,58,.08);
+  --aviso-bg:#FFF7E6; --aviso-borde:#F0D9A8; --aviso-fg:#6B4A0E;
   /* Categorías: color del ícono y tono suave de su cuadrito */
   --t-licitacion:#1D4E89;  --t-licitacion-suave:#E4EDF8;
   --t-consultoria:#0E6F6A; --t-consultoria-suave:#DFF2F0;
@@ -40,6 +41,7 @@
   --boton-bg:#8EC5FF; --boton-texto:#0B1626;
   --chip-on-bg:#F2F5FA; --chip-on-fg:#0B1626; --chip-fg:#C9D3E0; --chip-bg:transparent;
   --estrella:#F2C35B; --sombra:none;
+  --aviso-bg:#2E2412; --aviso-borde:#5A4522; --aviso-fg:#F2D39A;
   --t-licitacion:#8EB8F0;  --t-licitacion-suave:#1C3352;
   --t-consultoria:#6FD0C8; --t-consultoria-suave:#123A3A;
   --t-convocatoria:#C2B0F2; --t-convocatoria-suave:#2C2550;
@@ -98,6 +100,11 @@ main.contenedor { padding-top:36px; padding-bottom:64px; display:flex; flex-dire
 .chip svg { flex:none; }
 .chip[aria-pressed="true"], :root[data-tema="claro"] .chip[aria-pressed="true"] { background:var(--chip-on-bg); color:var(--chip-on-fg); border-color:var(--chip-on-bg); }
 .chip .cuenta { font-weight:400; opacity:.75; }
+
+/* --- Aviso de fuentes con problemas (atrasadas, sin respuesta) --- */
+.aviso-fuentes { display:flex; gap:12px; align-items:flex-start; padding:14px 18px; border-radius:12px; background:var(--aviso-bg); border:1px solid var(--aviso-borde); color:var(--aviso-fg); font-size:14px; line-height:1.55; }
+.aviso-fuentes svg { flex:none; margin-top:2px; }
+.aviso-fuentes ul { margin:0; padding:0; list-style:none; }
 
 /* --- Indicadores --- */
 .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
@@ -319,6 +326,8 @@ main.contenedor { padding-top:36px; padding-bottom:64px; display:flex; flex-dire
       </div>
     </div>
   </details>
+
+  <div class="aviso-fuentes oculto" id="avisoFuentes" role="status"></div>
 
   <section class="kpis oculto" aria-label="Indicadores" id="kpis"></section>
 
@@ -623,9 +632,24 @@ async function cargarDatos() {
   FUENTES_ACTIVAS = (j.fuentes || []).length;
   const g = new Date(j.generado);
   $("sello").textContent = `Datos del ${g.getDate()} ${MESES[g.getMonth()]}, ${g.toLocaleTimeString("es-CO", { hour: "numeric", minute: "2-digit" })} · ${j.total.toLocaleString("es-CO")} abiertas`;
+  mostrarAvisoFuentes(j.fuentes || []);
   DATOS = j;
   return j;
 }
+// Aviso cuando alguna fuente está atrasada o no respondió hoy
+function mostrarAvisoFuentes(fuentes) {
+  const lineas = fuentes.filter(f => f.estado && f.estado !== "ok").map(f => {
+    if (f.estado === "desactualizada") return `<b>${f.fuente}:</b> ${f.mensaje || "la fuente oficial está atrasada; pueden faltar oportunidades recientes"}.`;
+    if (f.estado === "error") return `<b>${f.fuente}:</b> no respondió hoy; se muestran las oportunidades anteriores que siguen abiertas.`;
+    return `<b>${f.fuente}:</b> hoy trajo menos datos de lo normal; se conservan las oportunidades anteriores que siguen abiertas.`;
+  });
+  const caja = $("avisoFuentes");
+  if (!lineas.length) { caja.classList.add("oculto"); return; }
+  caja.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+    + "<ul>" + lineas.map(l => `<li>${l}</li>`).join("") + "</ul>";
+  caja.classList.remove("oculto");
+}
+
 const POR_PAGINA = 30;
 
 const estado = { fichas: [], tipo: "todas", orden: "cierre", mostrar: POR_PAGINA, favs: {}, abiertas: {} };
