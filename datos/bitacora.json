@@ -1,5 +1,147 @@
 [
  {
+  "fecha": "2026-12-24T17:36:12.687Z",
+  "segundos": 185,
+  "fuentes": [
+   {
+    "fuente": "SECOP II",
+    "estado": "desactualizada",
+    "mensaje": "La fuente oficial no publica procesos nuevos desde el 20 dic; pueden faltar oportunidades recientes",
+    "oportunidades": 590,
+    "segundos": 2,
+    "informe": {
+     "recibidos": 703,
+     "directa": 0,
+     "adjudicado": 68,
+     "cerrado": 0,
+     "yaCerro": 24,
+     "enCurso": 18,
+     "sinFecha": 0,
+     "sinCoincidencia": 0,
+     "duplicado": 3,
+     "incompleto": 0,
+     "otrosEstados": {},
+     "otrasFases": {
+      "Clarification submission": 1,
+      "Estimate Phase": 1
+     },
+     "mostrados": 590,
+     "ultimaPublicacion": "2026-12-20",
+     "publicadosUltimos3Dias": 0
+    }
+   },
+   {
+    "fuente": "Banco Mundial",
+    "estado": "ok",
+    "oportunidades": 25,
+    "segundos": 13,
+    "informe": {
+     "recibidos": 2077,
+     "adjudicado": 1762,
+     "yaCerro": 289,
+     "sinFecha": 1,
+     "duplicado": 0,
+     "paisesConError": [],
+     "mostrados": 25
+    }
+   },
+   {
+    "fuente": "UNGM (ONU)",
+    "estado": "ok",
+    "oportunidades": 126,
+    "segundos": 185,
+    "informe": {
+     "paginas": 71,
+     "recibidos": 1043,
+     "otrasRegiones": 852,
+     "variasLocalizaciones": 63,
+     "sinFecha": 0,
+     "yaCerro": 0,
+     "duplicado": 2,
+     "tipos": {
+      "Request for quotation": 38,
+      "Call for individual consultants": 8,
+      "Invitation to bid": 37,
+      "Request for proposal": 23,
+      "Request for EOI": 10,
+      "Request for information": 3,
+      "Grant support-call for proposal": 3,
+      "Not set": 4
+     },
+     "paisesVistos": {
+      "Ukraine": 48,
+      "Afghanistan": 37,
+      "Pakistan": 26,
+      "Somalia": 26,
+      "Ethiopia": 26,
+      "Switzerland": 22,
+      "Syrian Arab Republic": 22,
+      "Bangladesh": 21,
+      "Moldova, Republic of": 20,
+      "Jordan": 19,
+      "Nigeria": 19,
+      "Congo, The Democratic Republic of the": 19,
+      "South Sudan": 18,
+      "Yemen": 17,
+      "Philippines": 17,
+      "Lebanon": 16,
+      "Tunisia": 15,
+      "Egypt": 15,
+      "Thailand": 14,
+      "Uganda": 13,
+      "Sierra Leone": 13,
+      "Iraq": 13,
+      "Kenya": 12,
+      "Sri Lanka": 12,
+      "Mozambique": 12
+     },
+     "mostrados": 126
+    }
+   },
+   {
+    "fuente": "Empleos.hn",
+    "estado": "error",
+    "mensaje": "La categoría Consultorías llegó vacía (¿cambió la página?)",
+    "oportunidades": 45,
+    "conservadasDeAyer": true,
+    "segundos": 5
+   },
+   {
+    "fuente": "HonduCompras (ONCAE)",
+    "estado": "error",
+    "mensaje": "HonduCompras no respondió tras 3 intento(s) (UND_ERR_CONNECT_TIMEOUT)",
+    "oportunidades": 26,
+    "conservadasDeAyer": true,
+    "segundos": 55
+   },
+   {
+    "fuente": "BCIE",
+    "estado": "ok",
+    "oportunidades": 22,
+    "segundos": 1,
+    "informe": {
+     "proyectos": 269,
+     "institucionales": 0,
+     "institucionalesNoConsultoria": 0,
+     "sinFecha": 0,
+     "yaCerro": 247,
+     "duplicado": 0,
+     "paises": {
+      "Argentina": 2,
+      "El Salvador": 4,
+      "Honduras": 6,
+      "Nicaragua": 3,
+      "Guatemala": 2,
+      "Belice": 3,
+      "Costa Rica": 2
+     },
+     "avisosEnPagina": 269,
+     "mostrados": 22
+    }
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-23T17:46:27.651Z",
   "segundos": 152,
   "fuentes": [
@@ -8920,103 +9062,6 @@
       "Viet Nam": 21
      },
      "mostrados": 292
-    }
-   }
-  ]
- },
- {
-  "fecha": "2026-11-05T11:53:15.240Z",
-  "segundos": 305,
-  "fuentes": [
-   {
-    "fuente": "SECOP II",
-    "estado": "ok",
-    "oportunidades": 2248,
-    "segundos": 3,
-    "informe": {
-     "recibidos": 2601,
-     "directa": 0,
-     "adjudicado": 21,
-     "cerrado": 0,
-     "yaCerro": 9,
-     "enCurso": 59,
-     "sinFecha": 0,
-     "sinCoincidencia": 0,
-     "duplicado": 264,
-     "incompleto": 0,
-     "otrosEstados": {},
-     "otrasFases": {
-      "Clarification submission": 15
-     },
-     "mostrados": 2248
-    }
-   },
-   {
-    "fuente": "Banco Mundial",
-    "estado": "ok",
-    "oportunidades": 29,
-    "segundos": 11,
-    "informe": {
-     "recibidos": 2077,
-     "adjudicado": 1759,
-     "yaCerro": 288,
-     "sinFecha": 1,
-     "duplicado": 0,
-     "paisesConError": [],
-     "mostrados": 29
-    }
-   },
-   {
-    "fuente": "UNGM (ONU)",
-    "estado": "ok",
-    "oportunidades": 298,
-    "segundos": 291,
-    "informe": {
-     "paginas": 120,
-     "recibidos": 1800,
-     "otrasRegiones": 1415,
-     "variasLocalizaciones": 87,
-     "sinFecha": 0,
-     "yaCerro": 0,
-     "duplicado": 0,
-     "tipos": {
-      "Request for quotation": 141,
-      "Call for individual consultants": 17,
-      "Request for proposal": 55,
-      "Invitation to bid": 74,
-      "Not set": 3,
-      "Request for information": 5,
-      "Request for EOI": 2,
-      "Call for implementing partners": 1
-     },
-     "paisesVistos": {
-      "Afghanistan": 58,
-      "Syrian Arab Republic": 44,
-      "Nigeria": 43,
-      "Ukraine": 39,
-      "Kenya": 37,
-      "Philippines": 35,
-      "Lebanon": 35,
-      "Pakistan": 34,
-      "Jordan": 33,
-      "Tunisia": 32,
-      "India": 31,
-      "Sri Lanka": 31,
-      "Egypt": 30,
-      "Uganda": 30,
-      "Ethiopia": 27,
-      "Bangladesh": 26,
-      "Austria": 26,
-      "Madagascar": 25,
-      "Yemen": 24,
-      "Palestine, State of": 21,
-      "Morocco": 21,
-      "Switzerland": 21,
-      "Bosnia and Herzegovina": 21,
-      "Viet Nam": 20,
-      "Congo, The Democratic Republic of the": 20
-     },
-     "mostrados": 298
     }
    }
   ]
